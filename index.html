@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>套餐选购</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        line: '#00C300'
+                    }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .card-shadow {
+                box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+            }
+            .card-transition {
+                transition: 0.2s ease;
+            }
+            .card-transition:active {
+                transform: scale(0.97);
+            }
+            .page-padding-bottom {
+                padding-bottom: calc(80px + 16px);
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 relative min-h-screen">
+    <!-- 主体内容区域 -->
+    <div class="px-4 py-6 max-w-xl mx-auto page-padding-bottom">
+        <!-- 标题 -->
+        <div class="text-center mb-6">
+            <h1 class="text-[22px] font-bold text-gray-800">套餐选购</h1>
+            <p class="text-gray-500 text-sm mt-1">精致好物 惊喜盲盒</p>
+        </div>
+
+        <!-- 产品容器：网格 2列 -->
+        <div class="grid grid-cols-2 gap-4">
+            <!-- 产品1 -->
+            <div class="bg-white rounded-xl overflow-hidden card-shadow card-transition">
+                <img src="img01.png" class="w-full h-36 object-cover" alt="情趣盲盒">
+                <div class="p-3">
+                    <h3 class="font-semibold text-gray-800 text-sm">情趣盲盒</h3>
+                    <p class="text-xs text-gray-500 mt-1 leading-relaxed">情趣用品惊喜盲盒</p>
+                    <div class="text-line font-bold text-sm mt-2">NT$480</div>
+                    <a href="https://line.me/R/ti/p/填入你的LINE_ID?message=%E6%83%85%E8%B6%A3%E7%9B%B2%E7%9B%92" target="_blank" class="block w-full mt-3 py-2 bg-line text-white text-center text-xs rounded-lg">
+                        立即购买
+                    </a>
+                </div>
+            </div>
+
+            <!-- 产品2 -->
+            <div class="bg-white rounded-xl overflow-hidden card-shadow card-transition">
+                <img src="img02.png" class="w-full h-36 object-cover" alt="体验套餐">
+                <div class="p-3">
+                    <h3 class="font-semibold text-gray-800 text-sm">体验套餐</h3>
+                    <p class="text-xs text-gray-500 mt-1 leading-relaxed">情趣用品盲盒一份，配套使用说明指导</p>
+                    <div class="text-line font-bold text-sm mt-2">NT$980</div>
+                    <a href="https://line.me/R/ti/p/填入你的LINE_ID?message=%E4%BD%93%E9%AA%8C%E5%A5%97%E9%83%8D" target="_blank" class="block w-full mt-3 py-2 bg-line text-white text-center text-xs rounded-lg">
+                        立即购买
+                    </a>
+                </div>
+            </div>
+
+            <!-- 产品3 -->
+            <div class="bg-white rounded-xl overflow-hidden card-shadow card-transition">
+                <img src="img03.png" class="w-full h-36 object-cover" alt="乐享套餐">
+                <div class="p-3">
+                    <h3 class="font-semibold text-gray-800 text-sm">乐享套餐</h3>
+                    <p class="text-xs text-gray-500 mt-1 leading-relaxed">精品情趣盲盒，搭配全套使用指南</p>
+                    <div class="text-line font-bold text-sm mt-2">NT$1980</div>
+                    <a href="https://line.me/R/ti/p/填入你的LINE_ID?message=%E4%B9%90%E4%BA%AB%E5%A5%97%E9%83%8D" target="_blank" class="block w-full mt-3 py-2 bg-line text-white text-center text-xs rounded-lg">
+                        立即购买
+                    </a>
+                </div>
+            </div>
+
+            <!-- 产品4 -->
+            <div class="bg-white rounded-xl overflow-hidden card-shadow card-transition">
+                <img src="img04.png" class="w-full h-36 object-cover" alt="尊享套餐">
+                <div class="p-3">
+                    <h3 class="font-semibold text-gray-800 text-sm">尊享套餐</h3>
+                    <p class="text-xs text-gray-500 mt-1 leading-relaxed">两款精选情趣盲盒，专属咨询服务</p>
+                    <div class="text-line font-bold text-sm mt-2">NT$4980</div>
+                    <a href="https://line.me/R/ti/p/填入你的LINE_ID?message=%E5%B0%8A%E4%BA%AB%E5%A5%97%E9%83%8D" target="_blank" class="block w-full mt-3 py-2 bg-line text-white text-center text-xs rounded-lg">
+                        立即购买
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 固定底部LINE总咨询按钮 -->
+    <div class="fixed left-0 right-0 bottom-0 px-4 py-3 bg-white">
+        <a href="https://line.me/R/ti/p/填入你的LINE_ID?message=%E5%92%A8%E8%A9%A2%E5%A5%97%E9%83%8D" target="_blank"
+           class="flex items-center justify-center w-full bg-line text-white rounded-full py-3.5 text-base font-medium">
+            <i class="fa fa-comment mr-2 text-lg"></i>
+            LINE联系咨询
+        </a>
+    </div>
+
+</body>
+</html>
